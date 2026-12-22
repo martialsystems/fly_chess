@@ -187,7 +187,7 @@ def _header_footer(canvas, doc) -> None:
     canvas.line(inch, letter[1] - 0.62 * inch, letter[0] - inch, letter[1] - 0.62 * inch)
     canvas.line(inch, 0.6 * inch, letter[0] - inch, 0.6 * inch)
     canvas.setFont("Times-Roman", 8)
-    canvas.drawString(inch, 0.42 * inch, "Martial Systems LLC. MIT. MaleCNS data CC BY 4.0.")
+    canvas.drawString(inch, 0.42 * inch, "Martial Systems LLC. MITNC-1.0. MaleCNS data CC BY 4.0.")
     canvas.drawRightString(letter[0] - inch, 0.42 * inch, f"{doc.page}")
     canvas.restoreState()
 
@@ -991,7 +991,7 @@ def build() -> Path:
             "Reproduce with .venv/bin/python -m pytest. "
             "Rebuild this PDF with .venv/bin/python scripts/make_method_note.py "
             "after pip install -e \".[figures]\". "
-            "Original code MIT. MaleCNS data CC BY 4.0.",
+            "Original code MITNC-1.0. MaleCNS data CC BY 4.0.",
             styles["left"],
         )
     )

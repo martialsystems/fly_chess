@@ -124,4 +124,4 @@ MaleCNS circuit (optional, large feathers, not games):
 
 Sequel work, if any, needs a new question. Another catalog, another head, or RL on the same rates is how a clean zero becomes a mushy almost. Occupancy is readable before a ply. One mix ply deletes the labels. That is closed.
 
-Original code MIT. MaleCNS data CC BY 4.0.
+Original code MITNC-1.0. MaleCNS data CC BY 4.0.

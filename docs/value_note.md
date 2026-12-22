@@ -92,4 +92,4 @@ Distill is A. Residual not promoted. `value --stage selfplay` exits.
 | `logs/value_lock.json` | Table |
 | `docs/planes_note.md` | Closed hanging/teacher policy |
 
-Original code MIT. MaleCNS data CC BY 4.0.
+Original code MITNC-1.0. MaleCNS data CC BY 4.0.

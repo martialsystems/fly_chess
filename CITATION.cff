@@ -4,7 +4,7 @@ message: If you use this locked split, cite commit b4c1875. There is no DOI yet.
 type: software
 authors:
   - name: Martial Systems LLC
-license: MIT
+license-url: "https://github.com/martialsystems/fly_chess/blob/main/LICENSE"
 repository-code: https://github.com/martialsystems/fly_chess
 url: https://github.com/martialsystems/fly_chess/tree/b4c1875
 abstract: >
