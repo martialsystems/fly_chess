@@ -148,7 +148,7 @@ MaleCNS identity/circuit only. No ply loop on 166k cells:
 | `src/fly_chess/train_value.py` | Mix-0 player, mix-1 probes |
 | `description.txt` | GitHub hook |
 
-The child-position value sequel is `docs/value_note.md`. Do not grind hanging labels or drop the shuffle. Code is MIT. MaleCNS data stays CC BY 4.0 (Berg et al., *Cell* 2026).
+The child-position value sequel is `docs/value_note.md`. Do not grind hanging labels or drop the shuffle. Code is under the MIT + NO CLAUDE License (MITNC-1.0). MaleCNS data stays CC BY 4.0 (Berg et al., *Cell* 2026).
 
 ## Methods card
 
